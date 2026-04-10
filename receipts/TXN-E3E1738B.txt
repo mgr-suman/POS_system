@@ -1,0 +1,35 @@
+========================================
+            My Retail Store             
+   123 Main Street, City, State 12345   
+             (555) 123-4567             
+========================================
+
+Transaction #: TXN-E3E1738B
+Date: 04/10/2026
+Time: 14:08:15
+
+----------------------------------------
+Item                        Qty     Amount
+----------------------------------------
+Organic Milk 1L               1      $4.89
+  Discount (2%)
+Dark Chocolate Bar            1      $2.99
+----------------------------------------
+
+Subtotal:                      $    7.88
+Discount:                      -$    0.10
+Sales Tax (8.25%):             $    0.64
+----------------------------------------
+TOTAL:                         $    8.42
+
+----------------------------------------
+Payment Method:      CREDIT
+Amount Tendered:     $    8.53
+Reference:           CARD-A20F221A
+
+========================================
+
+    Thank you for shopping with us!     
+Returns accepted within 30 days with receipt.
+
+****************************************

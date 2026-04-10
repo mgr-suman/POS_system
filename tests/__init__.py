@@ -1,0 +1,3 @@
+"""
+POS System Tests Package
+"""
